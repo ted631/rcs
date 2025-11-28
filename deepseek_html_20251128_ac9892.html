@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="hi-en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Crusher Owners Survival Guide - RAKANTHAM CRUSHER SOLUTION</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #d32f2f;
+      --primary-dark: #b71c1c;
+      --secondary: #1565c0;
+      --secondary-dark: #0d47a1;
+      --accent: #ff9800;
+      --light: #f5f7fa;
+      --dark: #1a1a1a;
+      --success: #2e7d32;
+      --warning: #f57c00;
+      --danger: #d32f2f;
+      --gray: #6c757d;
+      --white: #ffffff;
+      --shadow: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+      --radius: 12px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: var(--light);
+      overflow-x: hidden;
+    }
+
+    .app-container {
+      max-width: 1400px; /* Increased width */
+      margin: 0 auto;
+      background: var(--white);
+      box-shadow: var(--shadow-lg);
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* Header Styles */
+    .header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: white;
+      padding: 25px 20px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.1)"/></svg>');
+      background-size: cover;
+    }
+
+    .logo-container {
+      margin-bottom: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .company-logo {
+      max-width: 180px;
+      height: auto;
+      background: white;
+      padding: 12px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .header h1 {
+      font-size: 2.2em;
+      margin-bottom: 8px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      position: relative;
+      z-index: 1;
+    }
+
+    .header .tagline {
+      font-size: 1.1em;
+      opacity: 0.95;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95em;
+    }
+
+    .contact-item a {
+      color: white;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Navigation Styles */
+    .nav-container {
+      background: var(--dark);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .nav-scroll {
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .nav-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-btn {
+      background: none;
+      border: none;
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 0.9em;
+      transition: var(--transition);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    .nav-btn.active {
+      background: var(--primary);
+      font-weight: 600;
+    }
+
+    /* Main Content */
+    .main-content {
+      padding: 25px;
+    }
+
+    .section {
+      background: white;
+      margin: 25px 0;
+      padding: 25px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: none;
+      animation: fadeIn 0.5s;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section h2 {
+      color: var(--primary);
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section h2 i {
+      font-size: 1.2em;
+    }
+
+    .section h3 {
+      color: var(--secondary);
+      font-size: 1.4em;
+      margin: 20px 0 15px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Card Styles */
+    .card {
+      background: #f8f9fa;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      border-left: 5px solid var(--secondary);
+      transition: var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+
+    .card.danger {
+      border-left-color: var(--danger);
+      background: #ffebee;
+    }
+
+    .card.success {
+      border-left-color: var(--success);
+      background: #e8f5e9;
+    }
+
+    .card.warning {
+      border-left-color: var(--warning);
+      background: #fff3e0;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card-header i {
+      font-size: 1.3em;
+    }
+
+    /* Table Styles */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      box-shadow: var(--shadow);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    table th {
+      background: var(--secondary);
+      color: white;
+      padding: 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    table tr:nth-child(even) {
+      background: #f8f9fa;
+    }
+
+    table tr:hover {
+      background: #e3f2fd;
+    }
+
+    /* Checklist Styles */
+    .checklist-item {
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      margin: 8px 0;
+      background: #f8f9fa;
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+
+    .checklist-item:hover {
+      background: #e9ecef;
+    }
+
+    .checklist-item input[type="checkbox"] {
+      margin-right: 15px;
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      accent-color: var(--secondary);
+    }
+
+    .checklist-item label {
+      cursor: pointer;
+      flex: 1;
+    }
+
+    /* Button Styles */
+    .print-btn {
+      background: var(--secondary);
+      color: white;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1em;
+      cursor: pointer;
+      display: block;
+      margin: 30px auto;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .print-btn:hover {
+      background: var(--secondary-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Check Loss Button */
+    .check-loss-btn {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: white;
+      padding: 16px 32px;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.2em;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 25px auto;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+    }
+
+    .check-loss-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(211, 47, 47, 0.4);
+    }
+
+    /* ROI Calculator Styles */
+    .roi-calculator {
+      background: linear-gradient(135deg, #f5f7fa 0, #e3f2fd 100);
+      padding: 25px;
+      border-radius: var(--radius);
+      margin: 20px 0;
+    }
+
+    .calculator-inputs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .input-group {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .input-group label {
+      display: block;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 10px;
+      font-size: 1em;
+    }
+
+    .input-group input, .input-group select {
+      width: 100%;
+      padding: 12px;
+      font-size: 1.1em;
+      border: 2px solid var(--secondary);
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+
+    .input-group input:focus, .input-group select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+    }
+
+    .calculator-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin: 25px 0;
+    }
+
+    .result-card {
+      background: linear-gradient(135deg, var(--primary) 0, var(--primary-dark) 100%);
+      color: white;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.3s;
+    }
+
+    .result-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .result-card.severe {
+      background: linear-gradient(135deg, var(--primary-dark) 0, #7f0000 100%);
+    }
+
+    .result-card h4 {
+      font-size: 1.2em;
+      margin-bottom: 15px;
+      opacity: 0.95;
+    }
+
+    .result-card .amount {
+      font-size: 2.2em;
+      font-weight: bold;
+      margin: 10px 0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .result-card .hours {
+      font-size: 1em;
+      opacity: 0.9;
+    }
+
+    .whatsapp-roi-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: white;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-size: 1.2em;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+    }
+
+    .whatsapp-roi-btn:hover {
+      background: #20ba5a;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+      color: white;
+    }
+
+    /* Footer Styles */
+    .footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+
+    .footer h3 {
+      margin-bottom: 15px;
+      color: var(--white);
+    }
+
+    .footer p {
+      margin: 10px 0;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 20px 0;
+    }
+
+    .footer-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #32b8c6;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-link:hover {
+      color: #25D366;
+    }
+
+    /* Floating Action Button */
+    .fab-container {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 15px;
+    }
+
+    .fab {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .fab-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .fab-whatsapp {
+      background: #25D366;
+      color: white;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+      }
+      50% {
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.7);
+      }
+    }
+
+    .fab:hover {
+      transform: scale(1.1);
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 1.6em;
+      }
+      
+      .contact-info {
+        flex-direction: column;
+        gap: 10px;
+      }
+      
+      .nav-btn {
+        padding: 12px 15px;
+        font-size: 0.85em;
+      }
+      
+      .section {
+        padding: 20px;
+      }
+      
+      .section h2 {
+        font-size: 1.5em;
+      }
+      
+      .company-logo {
+        max-width: 140px;
+      }
+      
+      .calculator-inputs,
+      .calculator-results {
+        grid-template-columns: 1fr;
+      }
+      
+      .result-card .amount {
+        font-size: 1.8em;
+      }
+      
+      .footer-links {
+        flex-direction: column;
+        gap: 15px;
+      }
+      
+      .check-loss-btn {
+        padding: 14px 24px;
+        font-size: 1.1em;
+      }
+    }
+
+    @media print {
+      .nav-container,
+      .print-btn,
+      .fab-container {
+        display: none;
+      }
+      
+      .section {
+        display: block !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-container">
+        <img src="https://via.placeholder.com/180x60/ffffff/000000?text=RAKANTHAM" alt="RAKANTHAM CRUSHER SOLUTION" class="company-logo">
+      </div>
+      <h1>RAKANTHAM CRUSHER SOLUTION</h1>
+      <p class="tagline">ENGINEERED FOR PERFORMANCE</p>
+      
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:rakanthamcrushersolutions@gmail.com">rakanthamcrushersolutions@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <a href="tel:+918923880893">+91 89238 80893</a>
+        </div>
+      </div>
+      
+      <h2 style="margin-top: 20px; font-size: 1.5em;">The Crusher Owners Survival Guide</h2>
+      <p style="font-size: 1em;">Complete Maintenance &amp; Troubleshooting Manual</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+      <div class="nav-scroll">
+        <button class="nav-btn active" onclick="showSection('overview')">
+          <i class="fas fa-home"></i> Overview
+        </button>
+        <button class="nav-btn" onclick="showSection('jaw')">
+          <i class="fas fa-cog"></i> Jaw Crusher
+        </button>
+        <button class="nav-btn" onclick="showSection('cone')">
+          <i class="fas fa-cogs"></i> Cone Crusher
+        </button>
+        <button class="nav-btn" onclick="showSection('vsi')">
+          <i class="fas fa-industry"></i> VSI Crusher
+        </button>
+        <button class="nav-btn" onclick="showSection('maintenance')">
+          <i class="fas fa-tools"></i> Maintenance
+        </button>
+        <button class="nav-btn" onclick="showSection('troubleshoot')">
+          <i class="fas fa-wrench"></i> Troubleshoot
+        </button>
+        <button class="nav-btn" onclick="showSection('checklist')">
+          <i class="fas fa-clipboard-check"></i> Checklist
+        </button>
+        <button class="nav-btn" onclick="showSection('roi')">
+          <i class="fas fa-calculator"></i> ROI Calculator
+        </button>
+        <button class="nav-btn" onclick="showSection('contact')">
+          <i class="fas fa-address-book"></i> Contact Us
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Overview Section -->
+      <section id="overview" class="section active">
+        <h2><i class="fas fa-home"></i> Overview - Crusher Maintenance</h2>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-exclamation-triangle"></i>
+            <h3>Main Problems ?</h3>
+          </div>
+          <ul>
+            <li><strong>Improper Maintenance</strong> - maintenance weak, timely service nahi.</li>
+            <li><strong>Wrong Feed Material</strong> - size, type, material galat.</li>
+            <li><strong>Overloading</strong> - capacity se jyada load.</li>
+            <li><strong>Poor Lubrication</strong> - oil/grease sahi grade nahi.</li>
+            <li><strong>Worn Parts Not Replaced</strong> - parts time pe change nahi.</li>
+          </ul>
+        </div>
+
+        <h3><i class="fas fa-list"></i> Main Types of Crushers</h3>
+        <div class="card">
+          <div class="card-header">
+            <i class="fas fa-cog"></i>
+            <h4>1. Jaw Crusher</h4>
+          </div>
+          <p><strong>Use:</strong> Primary crushing - 600mm se 150mm tak.</p>
+          <p><strong>Best For:</strong> Hard rocks - granite, basalt.</p>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <i class="fas fa-cogs"></i>
+            <h4>2. Cone Crusher</h4>
+          </div>
+          <p><strong>Use:</strong> Secondary crushing - 150mm se 20mm tak.</p>
+          <p><strong>Best For:</strong> Better shape output.</p>
+        </div>
+        
+        <div class="card">
+          <div class="card-header">
+            <i class="fas fa-industry"></i>
+            <h4>3. VSI Crusher (Vertical Shaft Impactor)</h4>
+          </div>
+          <p><strong>Use:</strong> Final crushing - 20mm se 0-5mm sand.</p>
+          <p><strong>Best For:</strong> M-sand, fine aggregates.</p>
+        </div>
+
+        <div class="card warning">
+          <div class="card-header">
+            <i class="fas fa-star"></i>
+            <h3>Golden Rules for Long Life</h3>
+          </div>
+          <ol>
+            <li>Daily inspection - cracks, bolts, leak check.</li>
+            <li>Proper feeding - center, side feed balance.</li>
+            <li>Lubrication schedule follow.</li>
+            <li>Worn parts time pe replace.</li>
+            <li>Operators ko proper training.</li>
+            <li>Maintenance log book maintain.</li>
+          </ol>
+        </div>
+
+        <!-- Task 1: Check Your Loss Button -->
+        <div style="text-align: center; margin: 30px 0;">
+          <button class="check-loss-btn" onclick="showSection('roi')">
+            <i class="fas fa-calculator"></i> Check Your Loss!
+          </button>
+        </div>
+      </section>
+
+      <!-- Jaw Crusher Section -->
+      <section id="jaw" class="section">
+        <h2><i class="fas fa-cog"></i> Jaw Crusher - Complete Guide</h2>
+
+        <h3><i class="fas fa-exclamation-circle"></i> Common Problems &amp; Solutions</h3>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-times-circle"></i>
+            <h4>Problem 1: Excessive Jaw Plate Wear</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Feed material me metal parts.</li>
+            <li>Closed Side Setting (CSS) bahut tight.</li>
+            <li>Jaw plates ka material sahi grade nahi.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Feed pe metal detector lagao.</li>
+            <li>CSS ko manufacturer guide ke hisaab se set karo.</li>
+            <li>Manganese steel jaw plates (18%+) use karo.</li>
+            <li>200-300 hours ke baad plates flip/rotate karo.</li>
+          </ul>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-thermometer-full"></i>
+            <h4>Problem 2: Bearing Temperature High</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Lubrication kam.</li>
+            <li>Galat grade grease.</li>
+            <li>Bearing damage ya overloading.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Har 8 ghante bearing temperature check (normal 50-60°C).</li>
+            <li>Lithium-based EP2/EP3 grease use karo.</li>
+            <li>Over-greasing avoid (sirf 50-70% fill).</li>
+            <li>80°C se upar ho to machine turant band karke reason check.</li>
+          </ul>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-vihara"></i>
+            <h4>Problem 3: Excessive Vibration</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Uneven feeding (ek side heavy load).</li>
+            <li>Foundation bolts loose.</li>
+            <li>Flywheel imbalance ya toggle plate bent.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Feeding uniform rakho.</li>
+            <li>Foundation bolts weekly tighten check.</li>
+            <li>Toggle plate, eccentric shaft alignment inspect.</li>
+          </ul>
+        </div>
+
+        <h3><i class="fas fa-clipboard-list"></i> Daily Maintenance Checklist - Jaw Crusher</h3>
+        <div class="card success">
+          <ul>
+            <li>Jaw plates wear check.</li>
+            <li>All bolts tightness check.</li>
+            <li>Bearing temperature monitor.</li>
+            <li>Oil level check.</li>
+            <li>V-belt tension check.</li>
+            <li>Feed opening blockage check.</li>
+            <li>Discharge area clear rakho.</li>
+            <li>Unusual noise observe karo.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Cone Crusher Section -->
+      <section id="cone" class="section">
+        <h2><i class="fas fa-cogs"></i> Cone Crusher - Complete Guide</h2>
+
+        <h3><i class="fas fa-exclamation-circle"></i> Common Problems &amp; Solutions</h3>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-layer-group"></i>
+            <h4>Problem 1: Bowl Liner &amp; Mantle Wear</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Feed bahut fine.</li>
+            <li>Crushing chamber me material ka type mismatch.</li>
+            <li>Liner material low manganese.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Feed se pehle screening lagao.</li>
+            <li>High manganese steel liners (14-18% Mn) use karo.</li>
+            <li>Har 500 hours liner thickness check karo, 70% wear pe change.</li>
+          </ul>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-oil-can"></i>
+            <h4>Problem 2: Oil Contamination</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Sealing system damage.</li>
+            <li>Water cooling system leak.</li>
+            <li>Dust seals worn out.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Har 100 hours oil sample test.</li>
+            <li>Oil filter clean/change schedule.</li>
+            <li>Labyrinth/dust seals inspect aur replace.</li>
+          </ul>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-tachometer-alt"></i>
+            <h4>Problem 3: Crushing Force Fluctuation</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Hydraulic system me air.</li>
+            <li>Accumulator pressure low.</li>
+            <li>Feed irregular.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Hydraulic oil level 70-80% rakho.</li>
+            <li>Accumulator nitrogen pressure 85-90 bar maintain.</li>
+            <li>Feed hopper level constant rakho.</li>
+          </ul>
+        </div>
+
+        <h3><i class="fas fa-clipboard-list"></i> Daily Maintenance Checklist - Cone Crusher</h3>
+        <div class="card success">
+          <ul>
+            <li>Oil level &amp; pressure (15-25 PSI) check.</li>
+            <li>Bowl liner &amp; mantle condition dekhna.</li>
+            <li>Hydraulic pressure reading note.</li>
+            <li>Sealing system leakage check.</li>
+            <li>Feed distribution uniform rakho.</li>
+            <li>Discharge size consistent hai ya nahi.</li>
+            <li>Cooling water flow proper check.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- VSI Crusher Section -->
+      <section id="vsi" class="section">
+        <h2><i class="fas fa-industry"></i> VSI Crusher (Vertical Shaft Impactor) - Complete Guide</h2>
+
+        <h3><i class="fas fa-exclamation-circle"></i> Common Problems &amp; Solutions</h3>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-bolt"></i>
+            <h4>Problem 1: Rotor Tips Wear Fast</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Abrasive feed (quartzite, silica).</li>
+            <li>Rotor speed high.</li>
+            <li>Poor quality tips.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Tungsten carbide rotor tips use karo (life 3x).</li>
+            <li>RPM manufacturer recommended range pe rakho.</li>
+            <li>200 hours me tips inspect, corners rotate karo.</li>
+          </ul>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-vial"></i>
+            <h4>Problem 2: Poor Sand Quality</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Feed size galat (bahut bada/ chhota).</li>
+            <li>Rotor speed optimal nahi.</li>
+            <li>Cascade feeding sahi nahi.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Feed size 40-50mm maintain.</li>
+            <li>Rotor speed 1000-1500 RPM range.</li>
+            <li>Cascade ratio 70:30 (stone-on-stone : stone-on-anvil).</li>
+            <li>Air classifier setting se fineness control karo.</li>
+          </ul>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-cog"></i>
+            <h4>Problem 3: Bearing Failure</h4>
+          </div>
+          <p><strong>Causes:</strong></p>
+          <ul>
+            <li>Improper lubrication.</li>
+            <li>Rotor imbalance.</li>
+            <li>Dust/moisture heavy.</li>
+          </ul>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>Thin oil lubrication system (ISO VG 68) use karo.</li>
+            <li>Oil temperature 40-50°C maintain.</li>
+            <li>Bearing housing seals regularly check.</li>
+            <li>Rotor dynamic balancing karao.</li>
+          </ul>
+        </div>
+
+        <h3><i class="fas fa-clipboard-list"></i> Daily Maintenance Checklist - VSI Crusher</h3>
+        <div class="card success">
+          <ul>
+            <li>Rotor tips condition inspect.</li>
+            <li>Bearing vibration (5-8 mm/s) monitor.</li>
+            <li>Lubrication oil level &amp; temperature check.</li>
+            <li>Anvil ring wear check.</li>
+            <li>Feed distributor plate condition.</li>
+            <li>Discharge sand fineness check.</li>
+            <li>Drive belt tension proper.</li>
+            <li>Dust collection system ka function check.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Maintenance Section -->
+      <section id="maintenance" class="section">
+        <h2><i class="fas fa-tools"></i> Complete Maintenance Schedule - Crushers</h2>
+
+        <h3><i class="fas fa-calendar-day"></i> Daily Maintenance - 30 minutes</h3>
+        <table>
+          <tr>
+            <th>Task</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Visual Inspection</td>
+            <td>Cracks, wear, loose bolts check karein</td>
+          </tr>
+          <tr>
+            <td>Lubrication Check</td>
+            <td>Oil/grease levels, leakage check karein</td>
+          </tr>
+          <tr>
+            <td>Temperature Monitoring</td>
+            <td>Bearings, motor temperature note karein</td>
+          </tr>
+          <tr>
+            <td>Sound Test</td>
+            <td>Unusual noise to nahi aarhi</td>
+          </tr>
+          <tr>
+            <td>Vibration Check</td>
+            <td>Excessive vibration to nahi</td>
+          </tr>
+        </table>
+
+        <h3><i class="fas fa-calendar-week"></i> Weekly Maintenance - 2 hours</h3>
+        <table>
+          <tr>
+            <th>Task</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Bolts Tightening</td>
+            <td>Foundation &amp; mounting bolts tighten</td>
+          </tr>
+          <tr>
+            <td>Belt Inspection</td>
+            <td>V-belts wear &amp; tension check</td>
+          </tr>
+          <tr>
+            <td>Grease Application</td>
+            <td>Sab grease points pe fresh grease</td>
+          </tr>
+          <tr>
+            <td>Filter Cleaning</td>
+            <td>Air filters, oil filters clean</td>
+          </tr>
+          <tr>
+            <td>Wear Parts Check</td>
+            <td>Jaw plates, liners thickness measure</td>
+          </tr>
+        </table>
+
+        <h3><i class="fas fa-calendar-alt"></i> Monthly Maintenance - 4-6 hours</h3>
+        <table>
+          <tr>
+            <th>Task</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Deep Cleaning</td>
+            <td>Machine ki complete safai</td>
+          </tr>
+          <tr>
+            <td>Oil Analysis</td>
+            <td>Lubrication oil sample test</td>
+          </tr>
+          <tr>
+            <td>Alignment Check</td>
+            <td>Motor-crusher alignment verify</td>
+          </tr>
+          <tr>
+            <td>Electrical Inspection</td>
+            <td>Wiring, connections, contactors check</td>
+          </tr>
+          <tr>
+            <td>Safety Devices Test</td>
+            <td>Emergency stop, guards, interlocks test</td>
+          </tr>
+        </table>
+
+        <h3><i class="fas fa-calendar"></i> Quarterly Maintenance (3 months) - 1-2 days</h3>
+        <table>
+          <tr>
+            <th>Task</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Wear Parts Replacement</td>
+            <td>Jaw plates, liners 70% worn par replace</td>
+          </tr>
+          <tr>
+            <td>Bearing Inspection</td>
+            <td>Sare bearings open karke inspect</td>
+          </tr>
+          <tr>
+            <td>Oil Change</td>
+            <td>Lubrication oil complete change</td>
+          </tr>
+          <tr>
+            <td>Hydraulic System Service</td>
+            <td>Hydraulic fluid &amp; filters replace</td>
+          </tr>
+          <tr>
+            <td>Foundation Check</td>
+            <td>Concrete foundation me cracks check</td>
+          </tr>
+        </table>
+
+        <h3><i class="fas fa-calendar-check"></i> Annual Maintenance - 1 week shutdown</h3>
+        <table>
+          <tr>
+            <th>Task</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Complete Overhaul</td>
+            <td>Machine dismantle karke complete inspect</td>
+          </tr>
+          <tr>
+            <td>All Bearings Replace</td>
+            <td>Sab bearings new lagana</td>
+          </tr>
+          <tr>
+            <td>Shaft Inspection</td>
+            <td>Main shaft, eccentric shaft NDT test</td>
+          </tr>
+          <tr>
+            <td>Motor Service</td>
+            <td>Motor ki complete servicing</td>
+          </tr>
+          <tr>
+            <td>Painting &amp; Corrosion Protection</td>
+            <td>Body pe fresh paint &amp; anti-rust</td>
+          </tr>
+        </table>
+
+        <div class="card warning">
+          <div class="card-header">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Important Tips for Maintenance</h3>
+          </div>
+          <ul>
+            <li><strong>Maintenance Log:</strong> Har activity ka record - date, time, person, parts.</li>
+            <li><strong>Spare Parts Stock:</strong> Critical spares ready - jaw plates, bearings, belts.</li>
+            <li><strong>Trained Staff:</strong> Kam se kam 2 log maintenance trained.</li>
+            <li><strong>Tools &amp; Equipment:</strong> Torque wrench, bearing puller, grease gun ready.</li>
+            <li><strong>Shutdown Planning:</strong> Maintenance ke liye planned downtime.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Troubleshooting Section -->
+      <section id="troubleshoot" class="section">
+        <h2><i class="fas fa-wrench"></i> Troubleshooting Guide</h2>
+
+        <h3><i class="fas fa-exclamation-triangle"></i> Emergency Problems - Machine Turant Band</h3>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-volume-up"></i>
+            <h4>1. Loud Metallic Noise</h4>
+          </div>
+          <p><strong>Possible Causes:</strong></p>
+          <ul>
+            <li>Bearing damage.</li>
+            <li>Loose flywheel.</li>
+            <li>Metal parts feed mein.</li>
+          </ul>
+          <p><strong>Immediate Action:</strong></p>
+          <ol>
+            <li>Machine turant band karo.</li>
+            <li>Crushing chamber me metal remove karo.</li>
+            <li>Bearings ko manually feel karke roughness check karo.</li>
+            <li>Flywheel bolts tighten karo.</li>
+          </ol>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-vihara"></i>
+            <h4>2. Excessive Vibration</h4>
+          </div>
+          <p><strong>Possible Causes:</strong></p>
+          <ul>
+            <li>Foundation bolts loose.</li>
+            <li>Rotor unbalanced.</li>
+            <li>Toggle plate broken.</li>
+          </ul>
+          <p><strong>Immediate Action:</strong></p>
+          <ol>
+            <li>Machine band karo.</li>
+            <li>Foundation bolts check &amp; tighten.</li>
+            <li>Toggle plate pe crack/ break check karo.</li>
+            <li>Rotor balancing ka inspection.</li>
+          </ol>
+        </div>
+
+        <div class="card danger">
+          <div class="card-header">
+            <i class="fas fa-thermometer-full"></i>
+            <h4>3. Bearing Temperature Very High (&gt;80°C)</h4>
+          </div>
+          <p><strong>Possible Causes:</strong></p>
+          <ul>
+            <li>No lubrication.</li>
+            <li>Bearing seized.</li>
+            <li>Overloading.</li>
+          </ul>
+          <p><strong>Immediate Action:</strong></p>
+          <ol>
+            <li>Machine band karo.</li>
+            <li>Bearing ko naturally cool hone do.</li>
+            <li>Oil/grease level check karo.</li>
+            <li>Bearing damage ho to replace karo.</li>
+          </ol>
+        </div>
+
+        <h3><i class="fas fa-cogs"></i> Common Problems - Regular Operation</h3>
+        <table>
+          <tr>
+            <th>Problem</th>
+            <th>Cause</th>
+            <th>Solution</th>
+          </tr>
+          <tr>
+            <td>Low Production</td>
+            <td>Feed size bada, CSS tight</td>
+            <td>Feed size reduce, CSS adjust karo</td>
+          </tr>
+          <tr>
+            <td>Uneven Product Size</td>
+            <td>Worn jaw plates, irregular feed</td>
+            <td>Jaw plates replace, feed uniform karo</td>
+          </tr>
+          <tr>
+            <td>Frequent Belt Breaking</td>
+            <td>Wrong tension, pulley misalignment</td>
+            <td>Proper tension set, alignment check</td>
+          </tr>
+          <tr>
+            <td>Oil Leakage</td>
+            <td>Seals damage, over-filling</td>
+            <td>Seals replace, level correct rakho</td>
+          </tr>
+          <tr>
+            <td>Motor Overheating</td>
+            <td>Overloading, poor ventilation</td>
+            <td>Load reduce, motor fan/cleaning</td>
+          </tr>
+        </table>
+
+        <h3><i class="fas fa-chart-line"></i> Performance Issues</h3>
+        <div class="card">
+          <div class="card-header">
+            <i class="fas fa-filter"></i>
+            <h4>Problem: Output Material Bahut Fine</h4>
+          </div>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>CSS opening bada karo.</li>
+            <li>Feed size thoda bada rakho.</li>
+            <li>VSI rotor speed kam karo.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <i class="fas fa-mountain"></i>
+            <h4>Problem: Output Material Bahut Coarse</h4>
+          </div>
+          <p><strong>Solutions:</strong></p>
+          <ul>
+            <li>CSS opening kam karo.</li>
+            <li>Jaw plates wear check karo.</li>
+            <li>Feed size uniform rakho.</li>
+          </ul>
+        </div>
+
+        <div class="card warning">
+          <div class="card-header">
+            <i class="fas fa-user-hard-hat"></i>
+            <h3>Jab Expert Engineer Ko Bulana Zaroori Hai</h3>
+          </div>
+          <ul>
+            <li>Main shaft related problem.</li>
+            <li>Bearing bar-bar fail (2-3 baar saal me).</li>
+            <li>Foundation me major cracks.</li>
+            <li>Hydraulic system repeat problem.</li>
+            <li>Production 30% se jyada drop ho jaye.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Checklist Section -->
+      <section id="checklist" class="section">
+        <h2><i class="fas fa-clipboard-check"></i> Complete Maintenance Checklist - Print Use</h2>
+
+        <h3><i class="fas fa-sun"></i> Daily Checklist - Start</h3>
+        <div class="card">
+          <div class="checklist-item">
+            <input type="checkbox" id="daily1">
+            <label for="daily1">Visual inspection - cracks, loose parts</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily2">
+            <label for="daily2">Jaw plates / liners wear check</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily3">
+            <label for="daily3">Oil / grease levels check</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily4">
+            <label for="daily4">Bearing temperature note</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily5">
+            <label for="daily5">V-belt tension check</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily6">
+            <label for="daily6">All guards &amp; safety devices test</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily7">
+            <label for="daily7">Feed opening &amp; discharge area clean</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="daily8">
+            <label for="daily8">Unusual sound check</label>
+          </div>
+        </div>
+
+        <h3><i class="fas fa-calendar-week"></i> Weekly Checklist - 2 hours</h3>
+        <div class="card">
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly1">
+            <label for="weekly1">All foundation bolts tighten</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly2">
+            <label for="weekly2">Jaw plates thickness measure</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly3">
+            <label for="weekly3">All grease points fresh grease</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly4">
+            <label for="weekly4">V-belts condition inspect</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly5">
+            <label for="weekly5">Air filters clean</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly6">
+            <label for="weekly6">Oil filters check</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly7">
+            <label for="weekly7">Discharge conveyor belt condition</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="weekly8">
+            <label for="weekly8">Emergency stop button test</label>
+          </div>
+        </div>
+
+        <h3><i class="fas fa-calendar-alt"></i> Monthly Checklist</h3>
+        <div class="card">
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly1">
+            <label for="monthly1">Complete machine cleaning</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly2">
+            <label for="monthly2">Oil analysis lab test</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly3">
+            <label for="monthly3">Motor-crusher alignment verify</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly4">
+            <label for="monthly4">All electrical connections inspect</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly5">
+            <label for="monthly5">Toggle plate condition check</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly6">
+            <label for="monthly6">Eccentric shaft bearing inspect</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly7">
+            <label for="monthly7">Hydraulic system pressure test</label>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" id="monthly8">
+            <label for="monthly8">Foundation cracks check</label>
+          </div>
+        </div>
+
+        <div class="card warning">
+          <div class="card-header">
+            <i class="fas fa-book"></i>
+            <h3>Maintenance Log Book Format</h3>
+          </div>
+          <p>Har maintenance activity ka record rakhein:</p>
+          <table>
+            <tr>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Activity</th>
+              <th>Parts Replaced</th>
+              <th>Person Name</th>
+              <th>Remarks</th>
+            </tr>
+            <tr>
+              <td colspan="6" style="text-align: center; color: #666;">
+                Sample entries yahan likh sakte hain (print karke plant me use karein)
+              </td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+      <!-- ROI Calculator Section -->
+      <section id="roi" class="section">
+        <h2><i class="fas fa-calculator"></i> ROI Calculator - Financial Impact Analysis</h2>
+
+        <div class="card success">
+          <div class="card-header">
+            <i class="fas fa-info-circle"></i>
+            <h3>Important Note</h3>
+          </div>
+          <p><strong>Ye calculator aapko batayega ki plant breakdown se kitna financial loss hota hai.</strong></p>
+        </div>
+
+        <div class="roi-calculator">
+          <h3 style="text-align: center; color: var(--secondary); margin-bottom: 25px;">Plant Details</h3>
+
+          <div class="calculator-inputs">
+            <div class="input-group">
+              <label for="capacity">Daily Plant Capacity (TPH)</label>
+              <input type="number" id="capacity" value="250" min="1" onchange="calculateROI()" oninput="calculateROI()">
+            </div>
+
+            <div class="input-group">
+              <label for="costPerTon">Cost per Ton (₹)</label>
+              <input type="number" id="costPerTon" value="500" min="1" onchange="calculateROI()" oninput="calculateROI()">
+            </div>
+          </div>
+
+          <h3 style="text-align: center; color: var(--primary); margin-top: 30px; margin-bottom: 20px;">Downtime Loss Calculator</h3>
+
+          <div class="calculator-results">
+            <div class="result-card">
+              <h4>1 Hour Downtime</h4>
+              <div class="amount" id="loss1hour">1,25,000</div>
+              <div class="hours">1 Hour Loss</div>
+            </div>
+
+            <div class="result-card severe">
+              <h4>10 Hours Downtime</h4>
+              <div class="amount" id="loss10hour">12,50,000</div>
+              <div class="hours">Full Day Loss</div>
+            </div>
+          </div>
+
+          <div style="text-align: center; margin: 30px 0;">
+            <a href="#" id="roiWhatsappBtn" class="whatsapp-roi-btn" onclick="sendROIWhatsApp(event)">
+              <i class="fab fa-whatsapp"></i> WhatsApp Pe ROI Report Bhejo
+            </a>
+          </div>
+
+          <div class="card warning">
+            <div class="card-header">
+              <i class="fas fa-exclamation-triangle"></i>
+              <h4>Important:</h4>
+            </div>
+            <ul>
+              <li><strong>Loss sirf production ka nahi</strong> – labour, diesel, electricity, overhead sab include.</li>
+              <li><strong>Actual loss 1.5-2x hota hai</strong> – agar orders pending ho.</li>
+              <li><strong>Repeated breakdowns se reputation loss</strong> – customer dusre supplier ke paas chala jata hai.</li>
+            </ul>
+          </div>
+
+          <div class="card success" style="margin-top: 20px;">
+            <div class="card-header">
+              <i class="fas fa-shield-alt"></i>
+              <h3>Preventive Maintenance ka Return</h3>
+            </div>
+            <p style="font-size: 1.1em;">
+              Regular maintenance se breakdowns 50-70% tak kam ho sakte hain.
+            </p>
+            <ul>
+              <li><strong>Daily 30 minutes</strong> inspection se major breakdown avoid.</li>
+              <li><strong>₹50,000 - ₹1,00,000</strong> quarterly maintenance, lekin loss mein lakhon ki bachat.</li>
+              <li><strong>Spare parts stock</strong> se downtime hours se minutes ho sakte hain.</li>
+              <li><strong>Trained operators</strong> early warning signs pehle dekh lete hain.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="background: #e3f2fd; border-left-color: #1565c0; margin-top: 20px;">
+            <div class="card-header">
+              <i class="fas fa-chart-bar"></i>
+              <h3 style="margin-top: 0; color: #1565c0;">Real Example</h3>
+            </div>
+            <p><strong>Case Study:</strong> 250 TPH plant jahan proper maintenance start kiya gaya.</p>
+            <ul>
+              <li><strong>Problem:</strong> Jaw crusher bearing har 3 mahine me fail.</li>
+              <li><strong>Downtime:</strong> Har breakdown pe 16 hours loss.</li>
+              <li>
+                <strong>Annual Loss:</strong> 4 breakdown × 16 hours × ₹1,25,000
+                <strong style="color: #d32f2f;">= ₹80,00,000</strong>
+              </li>
+              <li><strong>Solution:</strong> Proper lubrication schedule, monthly bearing inspection.</li>
+              <li>
+                <strong>Investment:</strong> ₹2,00,000 annually maintenance pe.
+              </li>
+              <li>
+                <strong>Savings:</strong>
+                <strong style="color: #2e7d32;">₹78,00,000 per year!</strong>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us Section -->
+      <section id="contact" class="section">
+        <h2><i class="fas fa-address-book"></i> Contact Us - Crusher Enquiry Form</h2>
+        <div class="card success" style="max-width: 800px; margin: 0 auto;"> <!-- Task 2: Increased width -->
+          <form id="contactForm" onsubmit="submitEnquiry(event)">
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="firmName">Firm/Company Name *</label>
+              <input type="text" id="firmName" required placeholder="Aapki company ka naam">
+            </div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="clientName">Client Name *</label>
+              <input type="text" id="clientName" required placeholder="Aapka naam">
+            </div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="mobile">Mobile Number *</label>
+              <input type="tel" id="mobile" required placeholder="+91 9XXXXXXXXX">
+            </div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="location">Plant Location *</label>
+              <input type="text" id="location" required placeholder="District, State (e.g. Alwar, Rajasthan)">
+            </div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="crusherCompany">Plant mein kaunsi company ka Crusher installed hai? *</label>
+              <select id="crusherCompany" required>
+                <option value="">Select Crusher Brand</option>
+                <option value="Metso">Metso</option>
+                <option value="Sandvik">Sandvik</option>
+                <option value="Terex">Terex</option>
+                <option value="Powerscreen">Powerscreen</option>
+                <option value="McCloskey">McCloskey</option>
+                <option value="Others">Others (Please specify)</option>
+              </select>
+            </div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="crusherType">Crusher Type</label>
+              <select id="crusherType">
+                <option value="">Select Type</option>
+                <option value="Jaw Crusher">Jaw Crusher</option>
+                <option value="Cone Crusher">Cone Crusher</option>
+                <option value="VSI Crusher">VSI Crusher</option>
+              </select>
+            </div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+              <label for="problem">Main Problem Description</label>
+              <textarea id="problem" rows="4" placeholder="Aapko konsi problem aa rahi hai? (e.g. bearing failure, low production, etc.)" style="width: 100%; padding: 12px; font-size: 1.1em; border: 2px solid var(--secondary); border-radius: 8px;"></textarea>
+            </div>
+
+            <button type="submit" class="whatsapp-roi-btn" style="width: 100%; margin-top: 20px;">
+              <i class="fab fa-whatsapp"></i> Send Enquiry via WhatsApp
+            </button>
+          </form>
+        </div>
+
+        <div class="card" style="margin-top: 30px; max-width: 800px; margin-left: auto; margin-right: auto;"> <!-- Task 2: Increased width -->
+          <div class="card-header">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Our Service Areas</h3>
+          </div>
+          <p>We provide crusher maintenance services across India with special focus on:</p>
+          <ul>
+            <li><strong>North India:</strong> Rajasthan, Uttar Pradesh, Haryana, Punjab, Delhi</li>
+            <li><strong>Central India:</strong> Madhya Pradesh, Chhattisgarh</li>
+            <li><strong>West India:</strong> Gujarat, Maharashtra</li>
+            <li><strong>South India:</strong> Karnataka, Tamil Nadu, Andhra Pradesh, Telangana</li>
+          </ul>
+        </div>
+      </section>
+
+      <button class="print-btn" onclick="window.print()">
+        <i class="fas fa-print"></i> Print Complete Guide
+      </button>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <h3>RAKANTHAM CRUSHER SOLUTION</h3>
+      <p>ENGINEERED FOR PERFORMANCE</p>
+      
+      <div class="footer-links">
+        <a href="mailto:rakanthamcrushersolutions@gmail.com" class="footer-link">
+          <i class="fas fa-envelope"></i> rakanthamcrushersolutions@gmail.com
+        </a>
+        <a href="tel:+918923880893" class="footer-link">
+          <i class="fas fa-phone"></i> +91 89238 80893
+        </a>
+        <a href="https://wa.me/918923880893" target="_blank" class="footer-link">
+          <i class="fab fa-whatsapp"></i> +91 89238 80893
+        </a>
+      </div>
+      
+      <p>For service and support, contact us anytime</p>
+      <p style="font-size: 0.9em; opacity: 0.8;">
+        © 2025 RAKANTHAM CRUSHER SOLUTION. All rights reserved.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Floating Action Buttons -->
+  <div class="fab-container">
+    <a href="https://wa.me/918923880893?text=Hello%2C%20I%20need%20help%20with%20my%20crusher%20maintenance.%20Please%20assist%20me."
+       target="_blank"
+       class="fab fab-whatsapp"
+       title="WhatsApp Us">
+      <i class="fab fa-whatsapp fa-lg"></i>
+    </a>
+    <button class="fab fab-primary" onclick="scrollToTop()" title="Scroll to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(section => section.classList.remove('active'));
+
+      const buttons = document.querySelectorAll('.nav-btn');
+      buttons.forEach(btn => btn.classList.remove('active'));
+
+      document.getElementById(sectionId).classList.add('active');
+      
+      // Update active nav button
+      const navButtons = document.querySelectorAll('.nav-btn');
+      navButtons.forEach(btn => {
+        if (btn.textContent.includes(sectionId.charAt(0).toUpperCase() + sectionId.slice(1).replace(/([A-Z])/g, ' $1').trim())) {
+          btn.classList.add('active');
+        }
+      });
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function calculateROI() {
+      const capacity = parseFloat(document.getElementById('capacity').value) || 250;
+      const costPerTon = parseFloat(document.getElementById('costPerTon').value) || 500;
+
+      const loss1hour = capacity * costPerTon * 1;
+      const loss10hour = capacity * costPerTon * 10;
+
+      document.getElementById('loss1hour').textContent =
+        loss1hour.toLocaleString('en-IN');
+      document.getElementById('loss10hour').textContent =
+        loss10hour.toLocaleString('en-IN');
+    }
+
+    function sendROIWhatsApp(event) {
+      event.preventDefault();
+
+      const capacity = parseFloat(document.getElementById('capacity').value) || 250;
+      const costPerTon = parseFloat(document.getElementById('costPerTon').value) || 500;
+
+      const loss1hour = capacity * costPerTon * 1;
+      const loss10hour = capacity * costPerTon * 10;
+
+      const message =
+        '🔧 *Crusher ROI Report*%0A%0A' +
+        'Plant Capacity: ' + capacity + ' TPH%0A' +
+        'Cost per Ton: ₹' + costPerTon + '%0A%0A' +
+        '1 hour downtime loss: ₹' + loss1hour.toLocaleString('en-IN') + '%0A' +
+        '10 hours downtime loss: ₹' + loss10hour.toLocaleString('en-IN') + '%0A%0A' +
+        'Rakantham Crusher Solutions se preventive maintenance ka detailed solution chahiye.';
+
+      const whatsappUrl = 'https://wa.me/918923880893?text=' + message;
+      window.open(whatsappUrl, '_blank');
+    }
+
+    function submitEnquiry(event) {
+      event.preventDefault();
+
+      const formData = {
+        firmName: document.getElementById('firmName').value,
+        clientName: document.getElementById('clientName').value,
+        mobile: document.getElementById('mobile').value,
+        location: document.getElementById('location').value,
+        crusherCompany: document.getElementById('crusherCompany').value,
+        crusherType: document.getElementById('crusherType').value || 'Not specified',
+        problem: document.getElementById('problem').value || 'Not specified'
+      };
+
+      const message =
+        '🔧 *CRUSHER ENQUIRY FORM*%0A%0A' +
+        '🏢 *Firm Name:* ' + encodeURIComponent(formData.firmName) + '%0A' +
+        '👤 *Client:* ' + encodeURIComponent(formData.clientName) + '%0A' +
+        '📱 *Mobile:* ' + encodeURIComponent(formData.mobile) + '%0A' +
+        '📍 *Location:* ' + encodeURIComponent(formData.location) + '%0A' +
+        '🏭 *Crusher Brand:* ' + encodeURIComponent(formData.crusherCompany) + '%0A' +
+        '⚙️ *Crusher Type:* ' + encodeURIComponent(formData.crusherType) + '%0A' +
+        '🔧 *Problem:* ' + encodeURIComponent(formData.problem) + '%0A%0A' +
+        'Rakantham Crusher Solutions se maintenance help chahiye.';
+
+      const whatsappUrl = 'https://wa.me/918923880893?text=' + message;
+      window.open(whatsappUrl, '_blank');
+
+      document.getElementById('contactForm').reset();
+    }
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Initial ROI calculation
+    calculateROI();
+  </script>
+</body>
+</html>
